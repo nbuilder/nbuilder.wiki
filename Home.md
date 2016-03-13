@@ -4,7 +4,7 @@
   
 * [Building single object](SingleObjects)
 * [Lists](Building Lists)
-* [Persistence]
-* [Fluent Dates]
-* [Hierarchies]
+* [Persistence](Persistence)
+* [Fluent Dates](Fluent Dates)
+* [Hierarchies](Hierarchies)
 * [Configuration using the BuilderSetup class](Configuratino)
