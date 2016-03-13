@@ -1,6 +1,6 @@
 # NBuilder Documentation Wiki   
 
-## Table of contents<
+## Table of contents
   
 * [Building single object](SingleObjects)
 * [Lists](Building Lists)
