@@ -1,12 +1,10 @@
-<h2>NBuilder Documentation Wiki</h2>
-    
-<h3>Table of contents</h3>
-    
-<ul>
-    <li>[Building single object](SingleObjects)</li>
-    <li><a href="/wiki/Lists">Building lists</a></li>
-    <li><a href="/wiki/Persistence">Persistence</a></li>
-    <li><a href="/wiki/FluentDates">Fluent Dates</a></li>
-    <li><a href="/wiki/Hierarchies">Building hierarchies</a></li>
-    <li><a href="/wiki/Configuration">Configuration using the BuilderSetup class</a></li>
-</ul>
+# NBuilder Documentation Wiki   
+
+## Table of contents<
+  
+* [Building single object](SingleObjects)
+* <a href="/wiki/Lists">Building lists</a>
+* <a href="/wiki/Persistence">Persistence</a>
+* <a href="/wiki/FluentDates">Fluent Dates</a>
+* <a href="/wiki/Hierarchies">Building hierarchies</a>
+* <a href="/wiki/Configuration">Configuration using the BuilderSetup class</a>
