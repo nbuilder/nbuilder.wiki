@@ -3,7 +3,7 @@
 <h3>Table of contents</h3>
     
 <ul>
-    <li><a href="/wiki/SingleObjects">Building single objects</a></li>
+    <li>[Building single object](SingleObjects)</li>
     <li><a href="/wiki/Lists">Building lists</a></li>
     <li><a href="/wiki/Persistence">Persistence</a></li>
     <li><a href="/wiki/FluentDates">Fluent Dates</a></li>
