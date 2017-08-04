@@ -7,4 +7,4 @@
 * [Persistence](Persistence)
 * [Fluent Dates](Fluent Dates)
 * [Hierarchies](Hierarchies)
-* [Configuration using the BuilderSetup class](Configuratino)
+* [Configuration using the BuilderSetup class](Configuration)
